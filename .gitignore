@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+
+# Your own setup, if you work inside this folder
+/copilot-setup.md
